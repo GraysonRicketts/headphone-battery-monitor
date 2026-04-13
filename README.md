@@ -2,11 +2,7 @@
 
 A compact widget that sits **on your Windows taskbar** and shows the battery level of a connected Bluetooth device — no more clicking through Bluetooth menus.
 
-```
-┌────────────────────────────────────────────────────────────┐
-│ [Start] [Apps...]   [WH-1000XM5  ██████░░  75%]  [tray]  │
-└────────────────────────────────────────────────────────────┘
-```
+![example picture](image.png)
 
 The widget matches the taskbar's height and position exactly. Drag it left or right to place it wherever you want.
 
