@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show:*)",
+      "Bash(python --version 2>/dev/null && python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(mkdir -p \"C:/Users/grays/Code/headphone-battery-monitor/src/icons\")",
+      "Bash(cp \"C:/Users/grays/Code/Claude-Code-Usage-Monitor/src/icons/icon.ico\" \"C:/Users/grays/Code/headphone-battery-monitor/src/icons/icon.ico\")",
+      "Bash(cargo build:*)",
+      "Bash(cargo run:*)",
+      "Bash(ls target/release/*.exe)",
+      "Bash(ls target/debug/*.exe)",
+      "Bash(timeout 30 ./target/debug/debug_bt.exe)",
+      "Bash(echo \"EXIT_CODE: $?\")",
+      "Bash(xargs grep:*)",
+      "Bash(start \"\" \"$\\(pwd\\)/target/release/headphone-battery-monitor.exe\")",
+      "Bash(powershell:*)",
+      "Bash(timeout 60 ./target/debug/debug_bt.exe)",
+      "Bash(python:*)"
+    ]
+  }
+}
