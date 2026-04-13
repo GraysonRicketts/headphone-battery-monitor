@@ -111,12 +111,6 @@ Contents: `tray_offset` (pixels left of the system tray) and `pinned_device_id`.
 
 ---
 
-## Python prototype
-
-A Python version using tkinter + winsdk is also included (`monitor.py` / `bluetooth.py`). It requires Python 3.10+ and `pip install -r requirements.txt`. The `bluetooth.py` script can be run standalone to debug device enumeration issues independently of the UI.
-
----
-
 ## Uninstall
 
 1. Exit the monitor (right-click → Exit)
